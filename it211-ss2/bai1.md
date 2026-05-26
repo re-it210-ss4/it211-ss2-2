@@ -1,0 +1,2 @@
+Phần 1 - Phân tích logic
+Nguyên nhân gốc rễ khiến ứng dụng client không thể phân tích cú pháp là do phương thức trả về một chuỗi String thông qua products.toString(). Phương thức này sinh ra cấu trúc đặc thù của Java (ví dụ: [Product@1a2b3c, Product@4d5e6f]), hoàn toàn không tuân thủ định dạng cấu trúc JSON hợp lệ. Do thiếu cấu trúc Key-Value chuẩn, các thư viện phân tích JSON trên Client (như Axios, Retrofit) sẽ báo lỗi parse.
